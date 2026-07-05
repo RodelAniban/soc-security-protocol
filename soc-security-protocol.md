@@ -125,7 +125,7 @@ Severity definitions are detailed in Appendix A.
 
 ### 6.1 Preparation
 
-- Maintain an up-to-date Incident Response Plan, playbooks per incident type (ransomware, phishing/BEC, data exfiltration, insider threat, DDoS, cloud compromise), and current contact/escalation lists.
+- Maintain an up-to-date Incident Response Plan and current contact/escalation lists, along with incident-type-specific [playbooks](playbooks/README.md) (ransomware, phishing/BEC, data exfiltration, insider threat, DDoS, cloud account compromise).
 - Maintain forensic readiness: EDR isolation capability, log retention sufficient for investigation, pre-approved forensic imaging tooling.
 - Conduct tabletop exercises at least twice yearly; update playbooks based on lessons learned.
 
